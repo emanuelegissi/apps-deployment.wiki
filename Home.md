@@ -41,9 +41,9 @@ The generated unit name will be apps-network.service.
 
 You do not enable the `.network` file directly; systemd enables the generated `.service`.
 
-### Dex configuration (OIDC provider for Grist)
+## Dex configuration as OIDC provider for Grist
 
-#### Generate a bcrypt password hash, for Dex local password DB
+### Generate a bcrypt password hash, for Dex local password DB
 
 Install htpasswd tool and generate a bcrypt hash:
 
@@ -58,7 +58,7 @@ Also create a UUID for the user, Dex expects a stable userID):
 
 `uuidgen`
 
-#### Write Dex config file
+### Write Dex config file
 
 Create `/opt/apps/config/dex/config.yaml`:
 
@@ -98,3 +98,5 @@ redirectURIs must match the Grist OIDC callback path.
 Generate the client secret:
 
 `openssl rand -base64 48`
+
+
