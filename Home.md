@@ -1,8 +1,24 @@
 Welcome to the apps-deployment wiki!
 
-## Set the stati ip address
+## Setup LAN
+
+Remove proxy auth for apps server.
+Add DNS links to apps, dex, grist, n8n addresses.
+
+## Install debian 13 server
+
+hostname: apps
+domain: ss.dipvvf.it
+ip: 192.168.2.201
+netmask: 255.255.0.0
+routing: 192.168.0.1
+dns: 192.168.1.21 192.168.1.22
+proxy: http://proxy.ss.dipvvf.it
+
+## Set the static ip address and proxy
 
 https://www.rosehosting.com/blog/how-to-configure-a-static-ip-address-on-debian-13
+https://www.server-world.info/en/note?os=Debian_13&p=squid&f=2
 
 ## Install prerequisites on Debian 13
 
