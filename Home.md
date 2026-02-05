@@ -1,5 +1,9 @@
 Welcome to the apps-deployment wiki!
 
+## Set the stati ip address
+
+https://www.rosehosting.com/blog/how-to-configure-a-static-ip-address-on-debian-13
+
 ## Install prerequisites on Debian 13
 
 ```bash
@@ -15,6 +19,7 @@ Quadlets are handled by Podman’s systemd generator; you place `.container` and
 sudo mkdir -p \
   /opt/apps/config/caddy \
   /opt/apps/config/dex \
+  /opt/apps/config/grist \
   /opt/apps/persist/caddy/data \
   /opt/apps/persist/caddy/config \
   /opt/apps/persist/dex \
